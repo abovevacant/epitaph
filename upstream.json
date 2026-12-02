@@ -32,6 +32,12 @@
         "debuggerd/proto/tombstone.proto": "4bc64faf6b96c1f25a7b288802392f84872c948b39cd1a28f223ade68cf02af4"
       }
     },
+    "android17-qpr2-release": {
+      "reviewed_commit": "f27a8b52f9bf2b6c185c244ea0d7373df6ecfd8a",
+      "schemas": {
+        "debuggerd/proto/tombstone.proto": "03e4edd3f306cf01c3ff0ff976703de11596ba70f1fd9ac9e14b25e572ebb6bb"
+      }
+    },
     "android17-release": {
       "reviewed_commit": "545d2487e38192a2ce25040897ced877cf6b4f53",
       "schemas": {

@@ -30,6 +30,7 @@ public final class MemoryError {
 
   /** Type of memory error. */
   public enum Type {
+    /** Unknown or unspecified memory error type (renamed to {@code NONE} in Android 17 QPR2). */
     UNKNOWN(0),
     USE_AFTER_FREE(1),
     DOUBLE_FREE(2),
